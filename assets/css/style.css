@@ -1382,6 +1382,11 @@ html:is([lang="en"], [lang="fr"], [lang="it"], [lang="es"], [lang="de"]) .post__
 .post__body h2 { margin: 2.6em 0 0.9em; padding-left: 14px; border-left: 2px solid var(--accent); font-family: var(--f-head); font-weight: 500; font-size: clamp(18px, 2.4vw, 21px); line-height: 1.6; letter-spacing: 0.06em; }
 html:is([lang="en"], [lang="fr"], [lang="it"], [lang="es"], [lang="de"]) .post__body h2 { font-family: var(--f-logo); font-size: 24px; line-height: 1.3; letter-spacing: 0.01em; }
 .post__body figure { margin: 2.4em 0; }
+/* photos that are small originals (e.g. taken from X posts) are not blown up:
+   an upright opening photo stays narrow, and two upright photos sit side by side */
+.post__hero--narrow { width: min(100% - var(--gutter) * 2, 520px); }
+.post__body .post-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: start; margin: 2.4em 0; }
+.post__body .post-pair figure { margin: 0; }
 .post__body figcaption { margin-top: 10px; font-size: 13px; line-height: 1.7; color: var(--muted); }
 .post__body a { color: var(--accent-hi); }
 .post__body .press, .post__body .facts { margin: 0 0 1.6em; }
